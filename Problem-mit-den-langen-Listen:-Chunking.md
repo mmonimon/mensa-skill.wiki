@@ -12,7 +12,7 @@
 
 ## Beispiele:
 
-** Potsdam - Golm **
+**Potsdam - Golm**
 * Gemüseeintopf mit Tofu
 * Rindergeschnetzeltes mit Pasta und Salate
 * Rinderbraten mit Pasta und Salate

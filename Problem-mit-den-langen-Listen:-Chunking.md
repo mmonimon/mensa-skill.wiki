@@ -1,6 +1,6 @@
 # Chunking
 
-—> Vorschlag: Split an Komma und «oder»
+—> **Vorschlag**: Split von Gerichtsnamen an ',' und/oder 'oder'
 
 ## Allgemeine Beobachtungen:
 
@@ -11,8 +11,8 @@
 - Kategorie wichtig! (Mensas in Berlin unterscheiden z.B. Vorspeisen und Beilagen etc.)
 
 ## Beispiele:
+**Potsdam - Golm**  
 1. 
-**Potsdam - Golm**
 * Gemüseeintopf mit Tofu
 * Rindergeschnetzeltes mit Pasta und Salate
 * Rinderbraten mit Pasta und Salate
@@ -40,7 +40,7 @@
 * 2 gekochte Eier in Senfsoße mit Kartoffelpüree
 * Pastabuffet: Fusilli Tricolore alla Saporita mit Seelachswürfel in Weißwein-Sahnesoße
 
-**Berlin:**
+**Berlin:**  
 1.
 * Italienischer Pastasalat mit getrockneten Tomaten
 * Doppelte Salatschale

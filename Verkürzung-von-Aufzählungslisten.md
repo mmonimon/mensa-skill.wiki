@@ -1,6 +1,7 @@
 # Chunking
 
 —> **Vorschlag**: Split von Gerichtsnamen an ',' und/oder 'oder'
+--> **Überlegen**: auch nach 'mit' splitten? kann viel zu unaussagekräftig werden wie bei "Italienisches Nudelgericht mit Tofu" vs. "Italienisches Nudelgericht mit Salami"...
 
 ## Allgemeine Beobachtungen:
 

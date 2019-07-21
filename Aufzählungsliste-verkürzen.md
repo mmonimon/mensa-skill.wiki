@@ -4,6 +4,7 @@
 
 ## Allgemeine Beobachtungen:
 
+- Chunking mit SpaCy funktioniert zwar ok, aber es gibt keine Einheitliche Form von den Phrasen, wo man allgemein entscheiden kann, dass jetzt genau die NP passt und extrahiert werden soll.
 - immer ein Tradeoff zwischen Kürze und ausreichnendem Informationsgrad!
 - manche Phrasen sind schon kurz genung (—> «Schweinegeschnetzeltes mit Pasta»)
 - bei manchen Phrasen sind trotz der Länge "relevante" Informationen drin (—> «Lammhacksteak mit Joghurtdip und buntem Nudelreis» - wo musste man denn hier abschneiden?)

@@ -11,7 +11,7 @@
 - Kategorie wichtig! (Mensas in Berlin unterscheiden z.B. Vorspeisen und Beilagen etc.)
 
 ## Beispiele:
-
+1. 
 **Potsdam - Golm**
 * Gemüseeintopf mit Tofu
 * Rindergeschnetzeltes mit Pasta und Salate
@@ -22,7 +22,7 @@
 * 3erlei Nudeln --> 3erlei Nudeln, dazu Austernpilzsauce
 * 3erlei Nudeln --> 3erlei Nudeln, dazu veganes Gemüse
 * 3erlei Nudeln --> 3erlei Nudeln, dazu Hähnchenpfanne mit Oliven und Tomaten
-
+2. 
 * Italienisches Nudelgericht mit Tofu
 * Italienisches Nudelgericht mit Salami
 * Gebratene Sojastreifen in Honig-Senf-Sauce mit Mischgemüse und Reis
@@ -41,6 +41,7 @@
 * Pastabuffet: Fusilli Tricolore alla Saporita mit Seelachswürfel in Weißwein-Sahnesoße
 
 **Berlin:**
+1.
 * Italienischer Pastasalat mit getrockneten Tomaten
 * Doppelte Salatschale
 * Große Salatschale
@@ -65,7 +66,7 @@
 * Haselnussjoghurt
 * Quark mit Schwarzen Johannisbeeren
 * Schokoladenpudding
-
+2.
 * Antipasti
 * Italienischer Pastasalat mit getrockneten Tomaten
 * Doppelte Salatschale

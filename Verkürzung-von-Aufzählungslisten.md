@@ -141,7 +141,6 @@ for phrase in dishes:
 for phrase in dishes:
     if ',' in list(phrase) and '3erlei' not in phrase.split(' '):
         phrase1 = phrase[:list(phrase).index(',')]
-        # print(phrase, ' ', phrase1)
         print(phrase1)
     elif '3erlei' in phrase.split(' ') and 'oder' in phrase.split(' '):
         phrase2 = phrase.split(' ')[:phrase.split(' ').index('oder')]

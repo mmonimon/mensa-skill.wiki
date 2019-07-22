@@ -92,3 +92,61 @@
 * Quark mit Schwarzen Johannisbeeren
 * Haselnussjoghurt
 * Schokoladenpudding
+
+## Code
+
+```python
+import de_core_news_sm
+import requests
+
+def http_get(url):
+    response = requests.get(url)
+    if response.status_code < 200 or response.status_code >= 300:
+        response.raise_for_status()
+    return response.json()
+
+api_url_base = 'https://openmensa.org/api/v2/canteens'
+r = requests.get(api_url_base)
+
+mensas = [m for m in r.json() if m['city'] == 'Potsdam']
+# mensas = [m for m in r.json() if m['city'] == 'Magdeburg']
+# mensas = [m for m in r.json() if m['city'] == 'Berlin']
+
+name2id = dict([(e['name'], e['id']) for e in mensas])
+id2name = dict([(e['id'], e['name']) for e in mensas])
+
+day = '2019-07-03'
+this_query = api_url_base + '/' + str(name2id['Mensa Golm']) + '/days/' + day + '/meals'
+# this_query = api_url_base + '/' + str(name2id['Magdeburg Herrenkurg']) + '/days/' + day + '/meals'
+# this_query = api_url_base + '/' + str(name2id['Mensa TU Hardenbergstraße']) + '/days/' + day + '/meals'
+# this_query = api_url_base + '/' + str(name2id['Mensa FU II Otto-von-Simson-Straße']) + '/days/' + day + '/meals'
+
+r = requests.get(this_query)
+
+all_dishes = http_get(this_query)
+
+nlp = de_core_news_sm.load()
+
+dishes = [j['name'] for j in all_dishes]
+categories = [j['category'] for j in all_dishes]
+print(categories)
+
+for phrase in dishes:
+    phrase = nlp(phrase)
+    for token in phrase:
+        print([token.text, token.dep_, token.head.text, token.head.pos_])
+
+    print('\n')
+
+for phrase in dishes:
+    if ',' in list(phrase) and '3erlei' not in phrase.split(' '):
+        phrase1 = phrase[:list(phrase).index(',')]
+        # print(phrase, ' ', phrase1)
+        print(phrase1)
+    elif '3erlei' in phrase.split(' ') and 'oder' in phrase.split(' '):
+        phrase2 = phrase.split(' ')[:phrase.split(' ').index('oder')]
+        print(' '.join(phrase2))
+    else:
+        print(phrase)
+
+```
